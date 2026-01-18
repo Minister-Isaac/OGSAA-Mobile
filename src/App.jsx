@@ -4,7 +4,7 @@ import "./App.css"
 export default function App() {
   const APK_URL =
  
-    " https://github.com/Minister-Isaac/OGSAA-Mobile/releases/download/v1.0.0/application-606fc84d-1203-4a0c-b4eb-0715faf3bff0.apk";
+    "https://github.com/Minister-Isaac/OGSAA-Mobile/releases/download/v1.0.0/application-91af81a7-cf42-41a3-a63d-322e60dc0a49.apk";
 
   const handleDownload = () => {
     const link = document.createElement("a");
