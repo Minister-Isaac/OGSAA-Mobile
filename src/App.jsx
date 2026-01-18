@@ -3,7 +3,8 @@ import "./App.css"
 
 export default function App() {
   const APK_URL =
-    "https://github.com/Minister-Isaac/Apk_Release/releases/download/v1.0.0/application-606fc84d-1203-4a0c-b4eb-0715faf3bff0.apk";
+ 
+    " https://github.com/Minister-Isaac/OGSAA-Mobile/releases/download/v1.0.0/application-606fc84d-1203-4a0c-b4eb-0715faf3bff0.apk";
 
   const handleDownload = () => {
     const link = document.createElement("a");
@@ -22,7 +23,7 @@ export default function App() {
           <div className="logo-section">
             <div className="logo-badge">OGSAA</div>
             <span className="logo-text">
-              Ogun State Signage and Advertising Agency
+              OGUN STATE SIGNAGE AND ADVERTISING AGENCY
             </span>
           </div>
           <nav className="nav">
@@ -126,9 +127,9 @@ export default function App() {
               </p>
             </div>
             <div className="feature-card">
-              <h3>Offline Mode</h3>
+              <h3>Seamless Ticket Scanning</h3>
               <p>
-                Continue scanning even without internet connection, sync later
+                The OGSAA Mobile Advert 2026 app delivers a fast, accurate, and reliable ticket scanning experience. Built with advanced QR code recognition technology, it enables instant verification of tickets with minimal effort.
               </p>
             </div>
           </div>
